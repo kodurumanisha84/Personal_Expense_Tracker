@@ -1,0 +1,301 @@
+Date,Category,Amount,Payment_Method,Description
+2025-03-16,Bills,4367.56,Debit Card,Movie Ticket
+2025-04-09,Food,1365.91,Credit Card,Amazon Purchase
+2025-03-11,Entertainment,4256.59,Cash,Movie Ticket
+2025-04-01,Transport,4535.44,UPI,Restaurant
+2025-02-24,Entertainment,3128.79,Debit Card,Amazon Purchase
+2025-02-09,Transport,121.29,Credit Card,Restaurant
+2025-01-04,Shopping,4062.38,Credit Card,Restaurant
+2025-03-16,Bills,4944.83,Credit Card,Electricity Bill
+2025-01-12,Food,1782.93,Cash,Movie Ticket
+2025-03-17,Bills,1859.44,Cash,Bus Fare
+2025-06-06,Food,2448.57,UPI,Movie Ticket
+2025-03-07,Shopping,2345.05,Credit Card,Online Course
+2025-05-02,Shopping,4550.3,Credit Card,Movie Ticket
+2025-01-22,Transport,1582.54,Credit Card,Medical Store
+2025-04-19,Bills,2264.0,Credit Card,Bus Fare
+2025-01-28,Bills,4730.92,Cash,Movie Ticket
+2025-06-15,Education,918.45,Credit Card,Electricity Bill
+2025-05-07,Bills,245.55,Debit Card,Movie Ticket
+2025-05-19,Bills,2241.58,Debit Card,Electricity Bill
+2025-03-15,Food,4875.65,Cash,Medical Store
+2025-05-19,Food,1426.22,Cash,Online Course
+2025-03-05,Transport,426.23,Credit Card,Electricity Bill
+2025-04-27,Transport,2054.38,Debit Card,Amazon Purchase
+2025-04-08,Shopping,502.52,Credit Card,Restaurant
+2025-04-26,Food,4613.78,Debit Card,Bus Fare
+2025-05-13,Entertainment,4569.92,Credit Card,Restaurant
+2025-04-26,Shopping,2852.96,Debit Card,Restaurant
+2025-05-25,Shopping,3529.09,Cash,Amazon Purchase
+2025-04-26,Food,3361.38,Credit Card,Electricity Bill
+2025-06-17,Shopping,313.61,Debit Card,Amazon Purchase
+2025-01-10,Shopping,4044.05,Debit Card,Amazon Purchase
+2025-03-27,Education,4269.06,Credit Card,Electricity Bill
+2025-06-10,Food,3581.18,Cash,Restaurant
+2025-01-11,Shopping,2222.73,Debit Card,Bus Fare
+2025-03-15,Food,263.45,Debit Card,Amazon Purchase
+2025-03-15,Transport,3586.6,Credit Card,Electricity Bill
+2025-05-19,Food,3659.4,Debit Card,Online Course
+2025-04-26,Shopping,3147.37,Credit Card,Movie Ticket
+2025-05-04,Food,1021.55,Debit Card,Medical Store
+2025-06-07,Education,1405.79,Credit Card,Amazon Purchase
+2025-02-12,Entertainment,679.51,Cash,Bus Fare
+2025-01-16,Transport,2284.37,UPI,Electricity Bill
+2025-06-12,Entertainment,3915.66,Cash,Movie Ticket
+2025-03-24,Bills,3636.46,Debit Card,Restaurant
+2025-06-08,Bills,4179.35,Cash,Online Course
+2025-06-30,Bills,363.87,UPI,Movie Ticket
+2025-01-27,Food,4753.68,Credit Card,Amazon Purchase
+2025-05-25,Transport,321.14,Credit Card,Restaurant
+2025-04-22,Education,734.59,UPI,Restaurant
+2025-05-23,Healthcare,2476.15,Debit Card,Online Course
+2025-01-08,Healthcare,2558.1,Debit Card,Online Course
+2025-01-12,Transport,216.79,Debit Card,Amazon Purchase
+2025-04-21,Transport,1017.41,UPI,Electricity Bill
+2025-03-29,Healthcare,3516.67,Cash,Medical Store
+2025-03-16,Shopping,1959.43,Credit Card,Electricity Bill
+2025-02-26,Education,3863.24,Credit Card,Bus Fare
+2025-02-06,Education,4039.92,Cash,Amazon Purchase
+2025-05-05,Bills,3619.6,Cash,Medical Store
+2025-01-07,Entertainment,1265.02,Debit Card,Medical Store
+2025-05-10,Education,732.4,Credit Card,Medical Store
+2025-03-19,Education,3136.47,Debit Card,Amazon Purchase
+2025-05-22,Healthcare,3117.43,Cash,Online Course
+2025-05-23,Food,4095.88,Cash,Bus Fare
+2025-01-16,Healthcare,3320.24,Cash,Medical Store
+2025-06-22,Transport,266.83,Cash,Electricity Bill
+2025-06-04,Food,2316.64,Cash,Restaurant
+2025-06-28,Bills,4270.43,Cash,Restaurant
+2025-03-23,Food,3198.74,UPI,Restaurant
+2025-01-06,Transport,822.12,UPI,Medical Store
+2025-02-04,Bills,1943.83,Credit Card,Bus Fare
+2025-01-27,Bills,283.92,Credit Card,Medical Store
+2025-03-31,Food,3626.26,Cash,Medical Store
+2025-06-08,Healthcare,912.19,Cash,Amazon Purchase
+2025-02-06,Education,4717.23,UPI,Online Course
+2025-02-09,Shopping,617.73,Credit Card,Amazon Purchase
+2025-01-17,Bills,3227.83,UPI,Medical Store
+2025-01-26,Transport,1359.74,Cash,Medical Store
+2025-06-16,Entertainment,1072.93,Credit Card,Electricity Bill
+2025-03-10,Bills,552.1,UPI,Bus Fare
+2025-06-21,Shopping,3173.4,Debit Card,Online Course
+2025-05-08,Education,3864.87,UPI,Movie Ticket
+2025-01-01,Food,4910.4,Debit Card,Restaurant
+2025-05-23,Entertainment,2780.78,Credit Card,Online Course
+2025-01-30,Entertainment,4261.89,Credit Card,Online Course
+2025-02-19,Food,2611.33,Debit Card,Bus Fare
+2025-06-28,Healthcare,1501.72,UPI,Movie Ticket
+2025-03-28,Bills,1189.42,UPI,Restaurant
+2025-04-09,Entertainment,1732.98,Cash,Amazon Purchase
+2025-03-14,Bills,2988.75,Debit Card,Movie Ticket
+2025-01-31,Education,4648.81,Debit Card,Bus Fare
+2025-04-02,Transport,3801.89,Credit Card,Medical Store
+2025-02-04,Food,4774.24,Credit Card,Electricity Bill
+2025-03-26,Transport,4169.25,Cash,Electricity Bill
+2025-05-19,Shopping,1529.41,Debit Card,Restaurant
+2025-06-28,Food,875.53,Cash,Electricity Bill
+2025-01-30,Transport,541.39,Debit Card,Electricity Bill
+2025-05-20,Transport,3908.02,Cash,Medical Store
+2025-01-17,Healthcare,1894.83,Credit Card,Bus Fare
+2025-05-15,Transport,2865.09,UPI,Restaurant
+2025-03-01,Entertainment,1877.92,Debit Card,Electricity Bill
+2025-05-20,Shopping,3331.35,Cash,Online Course
+2025-04-16,Entertainment,3838.75,Debit Card,Electricity Bill
+2025-04-13,Shopping,1181.84,Cash,Restaurant
+2025-01-30,Food,1680.19,UPI,Amazon Purchase
+2025-04-19,Bills,1602.81,UPI,Electricity Bill
+2025-01-01,Healthcare,1516.68,UPI,Amazon Purchase
+2025-03-15,Bills,3042.97,Debit Card,Bus Fare
+2025-01-27,Bills,1216.62,UPI,Online Course
+2025-06-23,Shopping,1887.24,Debit Card,Bus Fare
+2025-03-04,Food,3903.18,Credit Card,Amazon Purchase
+2025-01-08,Transport,4908.75,Credit Card,Electricity Bill
+2025-06-06,Bills,1481.53,Debit Card,Electricity Bill
+2025-03-16,Transport,1608.1,UPI,Movie Ticket
+2025-01-20,Shopping,2416.17,Cash,Medical Store
+2025-05-08,Entertainment,4673.92,UPI,Electricity Bill
+2025-03-28,Healthcare,601.93,UPI,Bus Fare
+2025-03-13,Food,3568.36,Credit Card,Movie Ticket
+2025-01-20,Entertainment,1084.5,Credit Card,Online Course
+2025-04-03,Healthcare,3071.43,Credit Card,Online Course
+2025-01-20,Entertainment,3649.39,Debit Card,Online Course
+2025-02-21,Education,4545.18,Cash,Online Course
+2025-05-03,Education,2481.38,UPI,Bus Fare
+2025-04-10,Transport,3391.56,Credit Card,Restaurant
+2025-03-19,Food,3827.25,Debit Card,Medical Store
+2025-03-07,Shopping,4719.36,Debit Card,Amazon Purchase
+2025-01-11,Food,786.11,Cash,Bus Fare
+2025-03-13,Entertainment,4500.23,Debit Card,Electricity Bill
+2025-01-21,Food,4030.92,Credit Card,Restaurant
+2025-04-10,Shopping,2105.68,UPI,Restaurant
+2025-06-04,Entertainment,1995.67,Cash,Online Course
+2025-03-23,Bills,2000.66,UPI,Medical Store
+2025-03-15,Entertainment,2921.62,Debit Card,Amazon Purchase
+2025-04-09,Entertainment,4215.32,Debit Card,Online Course
+2025-02-20,Shopping,1945.98,Credit Card,Restaurant
+2025-05-06,Food,798.7,Credit Card,Online Course
+2025-01-23,Entertainment,789.71,UPI,Amazon Purchase
+2025-05-05,Food,1459.43,Debit Card,Online Course
+2025-05-18,Entertainment,4852.6,UPI,Online Course
+2025-01-06,Bills,1820.6,Credit Card,Movie Ticket
+2025-06-28,Entertainment,1917.04,UPI,Amazon Purchase
+2025-06-28,Healthcare,2908.89,UPI,Restaurant
+2025-06-05,Shopping,4289.24,UPI,Movie Ticket
+2025-06-18,Shopping,4016.2,UPI,Restaurant
+2025-05-13,Education,2203.98,UPI,Movie Ticket
+2025-04-11,Education,4449.32,Debit Card,Bus Fare
+2025-05-28,Shopping,3761.66,Credit Card,Restaurant
+2025-04-11,Food,2424.53,Credit Card,Movie Ticket
+2025-06-13,Shopping,3844.56,UPI,Movie Ticket
+2025-02-26,Bills,619.43,Credit Card,Online Course
+2025-06-22,Food,838.08,UPI,Electricity Bill
+2025-01-19,Bills,1598.7,UPI,Amazon Purchase
+2025-02-02,Shopping,3745.11,Cash,Amazon Purchase
+2025-04-29,Education,4075.95,Cash,Medical Store
+2025-02-03,Shopping,2813.52,Cash,Medical Store
+2025-04-09,Healthcare,1118.96,Debit Card,Electricity Bill
+2025-03-12,Shopping,768.34,UPI,Movie Ticket
+2025-06-01,Food,4987.7,Credit Card,Bus Fare
+2025-05-17,Bills,3492.3,Cash,Amazon Purchase
+2025-04-03,Education,4965.4,Credit Card,Bus Fare
+2025-04-10,Shopping,1381.05,Credit Card,Amazon Purchase
+2025-02-14,Transport,4100.31,Cash,Bus Fare
+2025-02-04,Entertainment,4935.86,Credit Card,Electricity Bill
+2025-06-22,Shopping,2383.28,UPI,Restaurant
+2025-05-07,Transport,3554.16,UPI,Movie Ticket
+2025-01-25,Healthcare,776.19,Debit Card,Movie Ticket
+2025-02-15,Entertainment,2186.57,UPI,Medical Store
+2025-03-13,Education,431.21,Credit Card,Restaurant
+2025-03-10,Education,4518.83,Cash,Bus Fare
+2025-05-18,Shopping,2363.56,Credit Card,Movie Ticket
+2025-04-07,Education,2405.03,Debit Card,Movie Ticket
+2025-02-02,Shopping,1543.82,Cash,Online Course
+2025-06-14,Healthcare,4496.84,Cash,Medical Store
+2025-04-10,Bills,1187.63,UPI,Medical Store
+2025-02-17,Transport,4349.49,Debit Card,Movie Ticket
+2025-05-02,Healthcare,3223.08,Credit Card,Electricity Bill
+2025-01-05,Bills,2810.56,UPI,Amazon Purchase
+2025-01-26,Education,2331.28,UPI,Electricity Bill
+2025-01-05,Education,666.0,Credit Card,Amazon Purchase
+2025-06-06,Shopping,4725.6,Credit Card,Medical Store
+2025-01-23,Shopping,456.94,UPI,Restaurant
+2025-05-27,Food,3391.95,Cash,Electricity Bill
+2025-01-07,Shopping,131.22,Cash,Online Course
+2025-03-12,Bills,2128.08,Cash,Medical Store
+2025-04-11,Entertainment,4907.09,UPI,Medical Store
+2025-03-14,Bills,3169.38,UPI,Movie Ticket
+2025-04-30,Education,3136.86,Cash,Restaurant
+2025-05-31,Bills,809.19,Credit Card,Amazon Purchase
+2025-01-09,Transport,618.6,Cash,Bus Fare
+2025-01-09,Bills,2106.46,UPI,Movie Ticket
+2025-03-20,Entertainment,4203.43,UPI,Bus Fare
+2025-03-05,Transport,539.93,Credit Card,Online Course
+2025-03-21,Transport,1513.16,UPI,Bus Fare
+2025-04-12,Healthcare,549.96,Debit Card,Amazon Purchase
+2025-01-15,Shopping,4185.48,Debit Card,Movie Ticket
+2025-06-23,Bills,3480.67,Debit Card,Bus Fare
+2025-04-17,Transport,3946.35,Cash,Online Course
+2025-06-23,Entertainment,2364.3,UPI,Restaurant
+2025-04-03,Education,3665.67,Credit Card,Bus Fare
+2025-05-23,Bills,4682.83,Credit Card,Movie Ticket
+2025-02-17,Food,2259.79,UPI,Online Course
+2025-03-01,Entertainment,2883.75,UPI,Online Course
+2025-03-08,Healthcare,1209.72,Credit Card,Movie Ticket
+2025-06-14,Education,4403.13,Debit Card,Movie Ticket
+2025-05-30,Bills,4181.43,Debit Card,Bus Fare
+2025-04-21,Bills,4759.98,Credit Card,Amazon Purchase
+2025-04-16,Entertainment,4065.42,Debit Card,Electricity Bill
+2025-06-16,Education,764.11,Cash,Bus Fare
+2025-06-10,Education,420.02,Debit Card,Movie Ticket
+2025-02-28,Transport,189.16,UPI,Electricity Bill
+2025-03-14,Transport,4438.51,UPI,Online Course
+2025-05-01,Healthcare,1164.64,Credit Card,Movie Ticket
+2025-05-07,Education,4725.58,UPI,Bus Fare
+2025-05-05,Shopping,1431.88,UPI,Medical Store
+2025-03-03,Entertainment,4605.91,Credit Card,Amazon Purchase
+2025-03-01,Bills,1132.42,Credit Card,Amazon Purchase
+2025-05-04,Bills,1816.96,UPI,Bus Fare
+2025-05-24,Transport,1595.23,Debit Card,Online Course
+2025-02-18,Bills,2742.58,Debit Card,Online Course
+2025-03-15,Bills,3785.77,UPI,Movie Ticket
+2025-01-03,Entertainment,2469.16,Debit Card,Online Course
+2025-03-05,Healthcare,887.53,Cash,Online Course
+2025-06-23,Healthcare,2582.0,Credit Card,Bus Fare
+2025-02-16,Shopping,2306.53,Credit Card,Electricity Bill
+2025-05-25,Shopping,4594.85,Credit Card,Medical Store
+2025-05-14,Entertainment,2907.46,Debit Card,Restaurant
+2025-02-25,Shopping,4478.76,Cash,Amazon Purchase
+2025-03-16,Bills,4832.71,Credit Card,Restaurant
+2025-01-01,Transport,757.51,Cash,Amazon Purchase
+2025-01-05,Shopping,2017.01,Credit Card,Movie Ticket
+2025-02-08,Transport,3797.16,Cash,Movie Ticket
+2025-02-12,Transport,4901.84,Cash,Movie Ticket
+2025-03-09,Entertainment,4700.0,UPI,Online Course
+2025-02-03,Bills,4603.66,Credit Card,Movie Ticket
+2025-04-24,Entertainment,1697.72,Cash,Restaurant
+2025-03-25,Entertainment,1718.81,Cash,Bus Fare
+2025-04-04,Food,3180.83,Cash,Movie Ticket
+2025-02-24,Healthcare,1145.33,UPI,Restaurant
+2025-06-22,Bills,4153.76,Credit Card,Bus Fare
+2025-06-23,Food,4462.57,Credit Card,Online Course
+2025-03-26,Transport,1429.61,Debit Card,Movie Ticket
+2025-06-04,Healthcare,4544.62,Credit Card,Medical Store
+2025-01-28,Shopping,3552.22,Cash,Medical Store
+2025-04-01,Bills,151.63,Cash,Electricity Bill
+2025-06-17,Education,3639.37,Cash,Bus Fare
+2025-06-25,Bills,1750.55,UPI,Restaurant
+2025-06-06,Transport,1227.13,Debit Card,Electricity Bill
+2025-02-27,Shopping,3302.78,Debit Card,Amazon Purchase
+2025-02-21,Transport,4536.88,Cash,Movie Ticket
+2025-06-14,Healthcare,2884.56,Credit Card,Electricity Bill
+2025-06-08,Healthcare,1830.47,Debit Card,Medical Store
+2025-05-13,Healthcare,3340.93,Debit Card,Electricity Bill
+2025-04-02,Healthcare,3663.22,UPI,Restaurant
+2025-05-15,Food,4616.27,UPI,Bus Fare
+2025-05-18,Food,2228.03,Credit Card,Movie Ticket
+2025-04-21,Bills,785.24,Cash,Movie Ticket
+2025-02-18,Transport,595.78,UPI,Bus Fare
+2025-04-07,Shopping,4703.35,Cash,Amazon Purchase
+2025-01-01,Bills,1466.39,Credit Card,Movie Ticket
+2025-03-23,Transport,3042.85,Cash,Movie Ticket
+2025-02-16,Healthcare,4254.14,Debit Card,Restaurant
+2025-02-28,Bills,4848.17,Credit Card,Medical Store
+2025-06-06,Transport,3303.5,Debit Card,Bus Fare
+2025-05-22,Education,4367.5,Credit Card,Movie Ticket
+2025-05-23,Education,4481.68,Credit Card,Movie Ticket
+2025-02-14,Education,812.94,Cash,Restaurant
+2025-03-23,Entertainment,1439.2,UPI,Medical Store
+2025-06-07,Bills,346.87,Credit Card,Amazon Purchase
+2025-01-14,Entertainment,1867.29,Credit Card,Bus Fare
+2025-06-15,Transport,4964.52,UPI,Amazon Purchase
+2025-05-22,Entertainment,4211.78,Debit Card,Electricity Bill
+2025-01-14,Healthcare,2244.52,UPI,Amazon Purchase
+2025-01-30,Shopping,402.73,Debit Card,Bus Fare
+2025-03-23,Shopping,4182.67,Credit Card,Electricity Bill
+2025-04-21,Transport,2706.6,UPI,Bus Fare
+2025-06-25,Healthcare,4032.4,Debit Card,Bus Fare
+2025-06-26,Education,4181.89,Debit Card,Online Course
+2025-01-25,Bills,1198.82,Cash,Amazon Purchase
+2025-03-15,Entertainment,3607.54,Cash,Medical Store
+2025-01-31,Bills,4779.4,Debit Card,Medical Store
+2025-02-13,Food,384.25,UPI,Online Course
+2025-05-21,Entertainment,389.76,Debit Card,Movie Ticket
+2025-04-08,Education,2871.7,Credit Card,Online Course
+2025-04-22,Food,1092.6,UPI,Online Course
+2025-02-16,Education,2124.63,Credit Card,Restaurant
+2025-06-27,Bills,1550.7,Debit Card,Movie Ticket
+2025-06-21,Bills,4289.6,Credit Card,Bus Fare
+2025-01-24,Bills,4566.01,Cash,Movie Ticket
+2025-05-18,Food,3279.06,UPI,Restaurant
+2025-01-22,Healthcare,4621.08,Credit Card,Movie Ticket
+2025-01-21,Entertainment,3005.33,Cash,Online Course
+2025-05-07,Food,1511.73,Cash,Movie Ticket
+2025-02-24,Education,290.34,UPI,Amazon Purchase
+2025-03-18,Healthcare,2411.31,UPI,Bus Fare
+2025-05-31,Transport,839.63,Cash,Medical Store
+2025-03-04,Transport,3010.61,Cash,Restaurant
+2025-03-27,Food,2136.95,Cash,Amazon Purchase
+2025-02-27,Transport,1134.99,Debit Card,Restaurant
+2025-04-06,Shopping,4866.46,Debit Card,Online Course
+2025-02-04,Entertainment,2907.58,UPI,Movie Ticket
+2025-06-06,Entertainment,4288.46,Credit Card,Electricity Bill
