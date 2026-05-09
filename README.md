@@ -177,30 +177,6 @@ streamlit run app.py
 
 ---
 
-# 📸 Screenshots
-
-## Dashboard
-
-Add dashboard screenshot here.
-
-## Add Expense Page
-
-Add expense form screenshot here.
-
-## Analytics Dashboard
-
-Add analytics screenshot here.
-
-## Charts
-
-Add charts screenshot here.
-
-## Reports
-
-Add report download screenshot here.
-
----
-
 # 📈 Sample Insights
 
 * Shopping was the highest spending category.
